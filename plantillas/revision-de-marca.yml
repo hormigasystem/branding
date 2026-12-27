@@ -1,0 +1,20 @@
+# Copia este archivo a .github/workflows/ de cada proyecto.
+# Revisa la marca en cada subida; si algo se sale del manual, avisa y detiene la publicación.
+name: Revisión de marca
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  marca:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          submodules: true
+      - name: Revisar colores, tipografía, degradados y sombras
+        run: node brand/tools/check-brand.js app
