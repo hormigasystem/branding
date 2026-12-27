@@ -14,8 +14,8 @@ main{flex:1;min-width:0;padding:32px 32px 48px;scrollbar-width:thin;scrollbar-co
 .card.sum+.card.sum:last-child{border-bottom:0}
 .empty{text-align:center;color:var(--muted);padding:24px;background:transparent;border:1px dashed var(--line)}
 /* tarjeta destacada azul (solo en el Dashboard) */
-.stm{display:grid;grid-template-columns:1.35fr 1fr;gap:32px;align-items:center;background:var(--brand);color:#FFFFFF;border-radius:var(--r-lg);padding:24px;margin-bottom:8px}
-.stm small{display:block;font-size:14px;color:#FFFFFF}
+.stm{display:grid;grid-template-columns:1.35fr 1fr;gap:32px;align-items:center;background:var(--brand);color:var(--white);border-radius:var(--r-lg);padding:24px;margin-bottom:8px}
+.stm small{display:block;font-size:14px;color:var(--white)}
 .stm-main>b{display:block;margin:8px 0 24px;font-size:var(--n-xl);font-weight:800;line-height:1.2;letter-spacing:-.035em;white-space:nowrap}
 
 /* ---------- barra lateral ---------- */
@@ -30,7 +30,7 @@ aside nav.foot{flex:none}
 .nav{display:flex;align-items:center;gap:12px;width:100%;min-height:36px;padding:6px 11px;border:1px solid transparent;border-radius:var(--r);background:none;font:inherit;font-size:14px;font-weight:600;color:var(--brand);text-align:left;cursor:pointer}
 .nav svg{flex-shrink:0;width:18px;height:18px;fill:none;stroke:var(--muted);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
 .nav:hover{background:var(--card);border-color:var(--line)}
-.nav.on,.nav.on:hover{background:var(--brand);border-color:var(--brand);color:#FFFFFF}
+.nav.on,.nav.on:hover{background:var(--brand);border-color:var(--brand);color:var(--white)}
 .nav.on svg{stroke:var(--accent)}
 .bdg{margin-left:auto;min-width:22px;padding:1px 6px;background:var(--accent);color:var(--on-accent);border-radius:99px;font-size:12px;font-weight:600;text-align:center;font-variant-numeric:tabular-nums}
 .bdg:empty{display:none}
@@ -43,14 +43,14 @@ aside.sc h1 span,aside.sc .dt,aside.sc .brand{display:none}
 aside.sc .logo{width:34px;height:42px}
 aside.sc .nav{justify-content:center;gap:0;padding-left:0;padding-right:0;font-size:0}
 /* enlace para saltar el menú */
-.skip{position:fixed;left:8px;top:8px;z-index:99;padding:8px 16px;border:0;border-radius:var(--r);background:var(--brand);color:#FFFFFF;font:inherit;font-size:14px;font-weight:600;cursor:pointer;transform:translateY(-200%)}
+.skip{position:fixed;left:8px;top:8px;z-index:99;padding:8px 16px;border:0;border-radius:var(--r);background:var(--brand);color:var(--white);font:inherit;font-size:14px;font-weight:600;cursor:pointer;transform:translateY(-200%)}
 .skip:focus{transform:none}
 
 /* ---------- botones ---------- */
 .btn{height:36px;padding:0 16px;border:1px solid transparent;border-radius:var(--r);background:var(--brand);color:var(--on-brand);font:inherit;font-size:14px;font-weight:600;cursor:pointer;transition:background .15s,color .15s,border-color .15s,scale .18s var(--ease)}
 .btn:not(.acc):not(.ghost):not(:disabled):hover{background:var(--accent);border-color:var(--accent);color:#000000}
 .btn.acc{background:var(--accent);color:var(--on-accent)}
-.btn.acc:hover{background:var(--brand);color:#FFFFFF}
+.btn.acc:hover{background:var(--brand);color:var(--white)}
 .btn.ghost{background:transparent;color:var(--brand);border-color:var(--line)}
 .btn.ghost:hover{border-color:var(--brand)}
 .btn.sm{height:32px;padding:0 12px;font-size:12px}
@@ -86,9 +86,9 @@ input::placeholder{color:var(--muted)}
 
 /* ---------- etiquetas y barras ---------- */
 .pill{display:inline-block;white-space:nowrap;padding:2px 9px;border-radius:99px;font-size:12px;font-weight:600;box-shadow:inset 0 0 0 1px var(--line)}
-.pill.top{background:var(--brand);color:#FFFFFF;box-shadow:none}
-.ok-box{background:var(--ok-bg);border-radius:var(--r);padding:8px 12px;color:var(--ink)}
-.ok-box svg{stroke:var(--ok)}
+.pill.top{background:var(--brand);color:var(--white);box-shadow:none}
+.ok-box{background:var(--positive-bg);border-radius:var(--r);padding:8px 12px;color:var(--ink)}
+.ok-box svg{stroke:var(--positive)}
 .bar,.ptrack{height:8px;background:var(--track);border-radius:99px;overflow:hidden;margin-top:8px}
 .bar i,.ptrack i{display:block;height:100%;background:var(--accent)}
 .warnico{display:inline-grid;place-items:center;width:16px;height:16px;margin-right:6px;border-radius:99px;background:var(--accent);color:#000000;font-style:normal;font-size:12px;font-weight:700;vertical-align:-3px}
@@ -106,12 +106,12 @@ dialog form{grid-template-columns:1fr;margin:0;gap:12px}
 .dacts{display:flex;justify-content:flex-end;gap:8px;margin-top:8px}
 
 /* ---------- avisos ---------- */
-#toast{position:fixed;left:50%;bottom:24px;z-index:95;display:flex;align-items:center;gap:10px;padding:10px 18px 10px 12px;border-radius:12px;background:var(--brand);color:#FFFFFF;font-size:14px;visibility:hidden;opacity:0;transform:translate(-50%,12px);transition:opacity .2s,transform .2s var(--ease),visibility .2s}
+#toast{position:fixed;left:50%;bottom:24px;z-index:95;display:flex;align-items:center;gap:10px;padding:10px 18px 10px 12px;border-radius:12px;background:var(--brand);color:var(--white);font-size:14px;visibility:hidden;opacity:0;transform:translate(-50%,12px);transition:opacity .2s,transform .2s var(--ease),visibility .2s}
 #toast.on{visibility:visible;opacity:1;transform:translate(-50%,0)}
-#toast i{display:grid;place-items:center;width:20px;height:20px;border-radius:99px;background:var(--ok)}
+#toast i{display:grid;place-items:center;width:20px;height:20px;border-radius:99px;background:var(--positive)}
 #toast i::after{content:'';width:4px;height:9px;margin-top:-2px;border:solid #000000;border-width:0 2px 2px 0;transform:rotate(45deg)}
 .tip{position:relative;display:block;width:max-content;max-width:100%;cursor:help}
-.tip::after{content:attr(data-tip);white-space:pre;position:absolute;left:0;top:calc(100% + 8px);z-index:20;padding:10px 14px;background:var(--brand);color:#FFFFFF;border-radius:var(--r);font-size:12px;line-height:1.8;display:none;pointer-events:none}
+.tip::after{content:attr(data-tip);white-space:pre;position:absolute;left:0;top:calc(100% + 8px);z-index:20;padding:10px 14px;background:var(--brand);color:var(--white);border-radius:var(--r);font-size:12px;line-height:1.8;display:none;pointer-events:none}
 .tip:hover::after,.tip:focus::after{display:block}
 
 /* ---------- lista desplegable con la paleta ---------- */

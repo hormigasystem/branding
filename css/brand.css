@@ -14,11 +14,12 @@
   --accent:#FF5E00;     /* acento y acción principal */
   --bg:#F8F7F1;         /* fondo general */
   --card:#FFFFFF;       /* tarjetas y superficies */
+  --white:#FFFFFF;      /* texto blanco sobre azul de marca (mismo valor que --card) */
   --ink:#000000;        /* texto principal */
   --muted:#566070;      /* texto secundario */
   --line:#C0C0C0;       /* bordes, divisores, pistas de barras */
-  --ok:#7DC242;         /* éxito y valores positivos (ícono o indicador) */
-  --ok-bg:#EAF7EB;      /* fondo de valores positivos */
+  --positive:#7DC242;     /* éxito y valores positivos (ícono o indicador) */
+  --positive-bg:#EAF7EB;  /* fondo de valores positivos */
   /* alias por uso */
   --edge:var(--line);
   --track:var(--line);
