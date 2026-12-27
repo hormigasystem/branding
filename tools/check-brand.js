@@ -38,6 +38,8 @@ function revisar(f) {
     for (const m of l.matchAll(/#([0-9a-fA-F]{8}|[0-9a-fA-F]{6}|[0-9a-fA-F]{3})(?![0-9a-zA-Z_-])/g)) {
       const antes = l[m.index - 1] || '';
       if (antes === '&' || /[\w]/.test(antes)) continue;
+      // selectores como $('#id') o querySelector("#id"): no son colores
+      if (/^[(\[]['"`]$/.test(l.slice(m.index - 2, m.index)) && /['"`]/.test(l[m.index + m[0].length] || '')) continue;
       if (m[1].length === 8) { falla(f, n, `color con transparencia ${m[0]}`); continue; }
       const h = norm(m[0]);
       if (!PALETA.includes(h)) falla(f, n, `color fuera de la paleta ${m[0]}`);
