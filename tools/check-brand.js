@@ -55,11 +55,10 @@ function revisar(f) {
       const v = m[1].trim().replace(/!important/i, '').trim();
       if (!/^('Plus Jakarta Sans'|"Plus Jakarta Sans"|inherit$)/i.test(v)) falla(f, n, `tipografía no permitida: ${v}`);
     }
-    // sombras: solo "none" o anillo sólido (0 0 0 Npx color)
+    // sombras: ninguna (solo "none"); anillos y foco se dibujan con borde u outline
     for (const m of l.matchAll(/box-shadow\s*:\s*([^;}]+)/gi)) {
       const v = m[1].trim().replace(/!important/i, '').trim();
-      const ok = v === 'none' || v.split(/,(?![^(]*\))/).every(p => /^(inset\s+)?0\s+0\s+0\s+\d+(\.\d+)?px\s+\S+(\s+inset)?$/i.test(p.trim()));
-      if (!ok) falla(f, n, `sombra no permitida: ${v}`);
+      if (v !== 'none') falla(f, n, `sombra no permitida (usa borde u outline): ${v}`);
     }
     if (/text-shadow\s*:/i.test(l) && !/text-shadow\s*:\s*none/i.test(l)) falla(f, n, 'sombra de texto');
   });

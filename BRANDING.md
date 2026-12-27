@@ -21,7 +21,7 @@ Proporción guía: 60% crema y blanco, 30% azul marino, 10% naranja.
 
 # 3. Reglamento estricto
 - Prohibido usar cualquier color HEX fuera de la paleta.
-- Prohibidos los degradados, las sombras y las transparencias que generen un color nuevo.
+- Prohibidos los degradados, las sombras (ningún `box-shadow`, tampoco como anillo o borde falso) y las transparencias que generen un color nuevo. Los anillos y el foco se dibujan con `border` u `outline`.
 - Única excepción autorizada: velo negro translúcido detrás de las ventanas emergentes (rgba(0,0,0,.55)).
 - El único negro es #000000 y los únicos grises son #566070 y #C0C0C0.
 - Prohibido usar colores por defecto del sistema, del navegador, de librerías o de plantillas. Esto incluye casillas, barras de desplazamiento, selección de texto y autocompletado.
@@ -89,6 +89,7 @@ Proporción guía: 60% crema y blanco, 30% azul marino, 10% naranja.
 - Transiciones de 0.15 s con curva cubic-bezier(.16,1,.3,1). Al presionar un botón se hunde 1 px.
 - Respeta siempre "reducir movimiento": sin animaciones cuando el usuario lo pide.
 - Incluye enlace "saltar al contenido", foco visible y etiquetas accesibles.
+- Foco de campos: contorno (`outline`) de 2 px #13273F pegado al borde, sin sombra.
 
 # 10. Mejoras y propuestas
 - Si tienes una mejora de diseño, una idea de color, una tipografía alternativa o cualquier cosa fuera de mi branding, no la apliques directamente.
@@ -104,3 +105,9 @@ Proporción guía: 60% crema y blanco, 30% azul marino, 10% naranja.
 
 # 12. Antes de entregar cualquier diseño o código
 Verifica que solo usaste los 9 colores HEX de la paleta (más el velo autorizado) y únicamente Plus Jakarta Sans, con el logo intacto, los estados con ícono y texto, y el texto legible. La revisión automática del kit debe terminar sin problemas.
+
+# 13. Diferencias funcionales (no son excepciones de marca)
+La marca es idéntica en todos los proyectos: colores, tipografía, componentes comunes y sus medidas. Un proyecto solo puede diferir donde su función lo exige, y nunca en colores, fuente ni reglas de este manual:
+- Pantallas y componentes propios de un proyecto que el kit no tiene (p. ej. la caja con teclado de PIN y las tablas de ventas en POS; tarjetas contraídas y diálogos de formularios en Finanzas). Usan las mismas variables y reglas.
+- Medidas táctiles más grandes en pantallas pensadas para usarse con el dedo (caja de POS).
+Todo lo demás debe verse igual. Si dos proyectos muestran el mismo componente, ambos usan el valor del kit.
