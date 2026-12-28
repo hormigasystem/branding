@@ -261,7 +261,7 @@ Todo lo demás debe verse igual. Si dos proyectos muestran el mismo componente, 
 - Modo celular en Finanzas; modo oscuro en cualquiera.
 
 # 21. Historial
-- 27-12-2026: auditoría contra el kit; se agregan fuentes y favicon, índice, 8.10, botones de pago, tarjeta-botón y saltar; pendientes P10 y P11.
+- 27-12-2026: auditoría contra el kit; se agregan fuentes y favicon, índice, 8.10, botones de pago, tarjeta-botón y saltar; se resuelven P10 (pestañas) y P11 (casillas).
 - 27-12-2026: se aprueban las 9 decisiones de la sección 22.
 - 27-12-2026: se añaden 8.1 a 8.9 y 14 a 22, documentadas desde el código de ambas apps. POS ya carga `components.css` (rama local `ajuste-marca-pos`, sin publicar).
 
@@ -280,8 +280,8 @@ Todo lo demás debe verse igual. Si dos proyectos muestran el mismo componente, 
 | P8 | POS: inicio del panel es pantalla propia (§13) | Cumple |
 | P9 | Barra lateral crema (§7) | Las instrucciones globales de Claude dicen `#13273F` |
 
-## Pendientes (sin regla nueva hasta aprobar)
-| # | Diferencia | Recomendación |
+## Resueltas después
+| # | Regla | Estado del código |
 |---|---|---|
-| P10 | §8.4 dice que las pestañas bajan a dos líneas; `components.css` las deja en una con desplazamiento (POS ya lo corrige) | Ajustar el kit al manual |
-| P11 | Casillas del panel POS en azul; el kit las pinta naranja | Naranja, como el kit |
+| P10 | Las pestañas bajan a dos líneas, nunca se cortan (§8.4) | Kit y POS cumplen; Finanzas al actualizar el kit |
+| P11 | Casillas naranjas; en el acceso, azules (§8.2) | POS cumple |

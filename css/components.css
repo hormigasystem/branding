@@ -76,8 +76,8 @@ input::placeholder{color:var(--muted)}
 .chk input{width:16px;height:16px;accent-color:var(--accent)}
 
 /* ---------- pestañas y selectores ---------- */
-.tabs{display:flex;gap:24px;overflow-x:auto;scrollbar-width:none;border-bottom:1px solid var(--line);margin-bottom:16px}
-.tabs button{flex:none;white-space:nowrap;padding:10px 0;margin-bottom:-1px;border:0;border-bottom:2px solid transparent;background:none;color:var(--muted);font:inherit;font-size:14px;font-weight:600;cursor:pointer}
+.tabs{display:flex;gap:24px;border-bottom:1px solid var(--line);margin-bottom:16px}
+.tabs button{flex:0 1 auto;padding:10px 0;margin-bottom:-1px;border:0;border-bottom:2px solid transparent;background:none;color:var(--muted);font:inherit;font-size:14px;font-weight:600;cursor:pointer}
 .tabs button.on{color:var(--brand);border-bottom-color:var(--accent)}
 .seg{display:inline-flex;max-width:100%;gap:2px;padding:3px;background:var(--bg);border-radius:10px}
 .seg button{flex:none;white-space:nowrap;padding:5px 11px;border:1px solid transparent;border-radius:var(--r);background:transparent;color:var(--muted);font:inherit;font-size:12px;font-weight:600;cursor:pointer}
