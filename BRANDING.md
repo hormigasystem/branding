@@ -261,17 +261,18 @@ Todo lo demás debe verse igual. Si dos proyectos muestran el mismo componente, 
 - Modo celular en Finanzas; modo oscuro en cualquiera.
 
 # 21. Historial
+- 27-12-2026: kit, Finanzas Personales y Sistema POS publicados.
 - 27-12-2026: auditoría contra el kit; se agregan fuentes y favicon, índice, 8.10, botones de pago, tarjeta-botón y saltar; se resuelven P10 (pestañas) y P11 (casillas).
 - 27-12-2026: se aprueban las 9 decisiones de la sección 22.
-- 27-12-2026: se añaden 8.1 a 8.9 y 14 a 22, documentadas desde el código de ambas apps. POS ya carga `components.css` (rama local `ajuste-marca-pos`, sin publicar).
+- 27-12-2026: se añaden 8.1 a 8.9 y 14 a 22, documentadas desde el código de ambas apps. POS ya carga `components.css`.
 
 # 22. Decisiones y pendientes
 
 ## Aprobadas (27-12-2026)
-| # | Regla | Estado del código (ramas locales, sin publicar) |
+| # | Regla | Estado del código (publicado) |
 |---|---|---|
 | P1 | Un eslogan por sistema, solo en el acceso (§1) | Cumple |
-| P2 | Foco de botones naranja (§4) | Kit y POS cumplen; Finanzas al actualizar el kit |
+| P2 | Foco de botones naranja (§4) | Cumple |
 | P3 | Menú de 32 px (§7) | Cumple |
 | P4 | Ventanas de 440, 640 u 840 px (§8.6) | POS cumple |
 | P5 | Botones de ventana a la derecha (§8.6) | POS cumple |
@@ -283,5 +284,5 @@ Todo lo demás debe verse igual. Si dos proyectos muestran el mismo componente, 
 ## Resueltas después
 | # | Regla | Estado del código |
 |---|---|---|
-| P10 | Las pestañas bajan a dos líneas, nunca se cortan (§8.4) | Kit y POS cumplen; Finanzas al actualizar el kit |
+| P10 | Las pestañas bajan a dos líneas, nunca se cortan (§8.4) | Cumple |
 | P11 | Casillas naranjas; en el acceso, azules (§8.2) | POS cumple |
