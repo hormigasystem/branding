@@ -1,6 +1,8 @@
 Actúa como diseñador de marca y producto senior. Aplica este manual en todo lo que diseñes o programes para mis proyectos. Toma como referencia el proyecto Finanzas Personales, de Hormiga System®. El resultado siempre debe verse premium.
 
-> Borrador de actualización (27-12-2026), sin publicar en `hormigasystem/branding`. Las secciones 1 a 13 conservan su número y su regla. Las 9 decisiones de la sección 22 ya son regla; parte del código todavía no las cumple.
+> Versión del 27-12-2026. Si el manual y el código no coinciden, manda el manual; las diferencias conocidas están en la sección 22.
+
+**Índice:** 1 Marca · 2 Paleta · 3 Reglamento · 4 Contraste · 5 Tipografía · 6 Logo · 7 Estructura · 8 Componentes · 9 Movimiento y accesibilidad · 10 Mejoras · 11 Kit · 12 Antes de entregar · 13 Diferencias funcionales · 14 Acceso · 15 Caja táctil · 16 Ticket · 17 Inicio · 18 Redacción · 19 Favicon · 20 Prohibido · 21 Historial · 22 Decisiones y pendientes
 
 # 1. Marca
 - Marca: Hormiga System®. Cada sistema lleva su nombre propio (ejemplo: "Finanzas Personales").
@@ -54,7 +56,7 @@ Proporción guía: 60 % crema y blanco, 30 % azul marino, 10 % naranja.
 
 # 5. Tipografía obligatoria: Plus Jakarta Sans
 - Única en todo: títulos, cuerpo, botones, etiquetas, números y placeholders. Botones, campos y listas la heredan.
-- Alojada en el propio sitio: `fonts/`, woff2 latin y latin-ext, pesos 500–800, `font-display: swap`, con `preload` del latin. Sin peticiones a Google.
+- Alojada en el propio sitio: copia los dos archivos de `fonts/` del kit, woff2 latin y latin-ext, pesos 500–800, `font-display: swap`, con `preload` del latin. Sin peticiones a Google.
 - Escala: 12, 14, 16, 20, 24, 32, 48 px. Nada menor a 12 px.
 
 | Nivel | Tamaño / peso | Interlineado / espaciado | Color |
@@ -67,6 +69,7 @@ Proporción guía: 60 % crema y blanco, 30 % azul marino, 10 % naranja.
 | Cuerpo, botón, menú | 14 / 500 (botón 600) | 1.5 | `#000000` |
 | Etiqueta y dato secundario | 12 / 500 | 1.5 | `#566070` |
 
+- Sobre azul marino, el texto pequeño va en peso 600 con `letter-spacing: .01em`.
 - Dinero: `tabular-nums lining-nums`; símbolo y decimales más pequeños que el monto (mínimo 12 px). Son la única excepción a la escala, porque se calculan en `em`.
 
 # 6. Logo
@@ -76,12 +79,14 @@ Proporción guía: 60 % crema y blanco, 30 % azul marino, 10 % naranja.
 - Acceso: centrado sobre `#13273F`, alto `min(36vh, 21vw, 420px)`.
 - Margen libre de al menos la mitad de su altura. Mínimo 24 px de alto.
 - El nombre junto al logo no lleva punto ni adorno.
-- Si falta el archivo, pídelo antes de continuar.
+- Archivos del kit: `logo-hormiga.svg` y `favicon-32.png`. Si falta alguno, pídelo antes de continuar.
 
 # 7. Estructura y diseño visual
 - Compacto: poco espacio dentro y entre tarjetas y listas. Ritmo 8, 16, 24, 32, 48 px.
 - Barra lateral de 248 px, fondo `#F8F7F1` (nunca azul), borde derecho de 1 px. De arriba abajo: logo y nombre (línea inferior), secciones agrupadas, cuenta, fecha y "Hormiga System®".
 - Menú: texto `#13273F`, icono `#566070`. Cursor encima: fondo blanco con borde. Activo: fondo `#13273F`, texto blanco, icono `#FF5E00`. Alto de cada elemento: 32 px.
+- Nombre junto al logo: 16 / 800. Rótulo de grupo: 12 / 600 gris.
+- Contraída: 72 px, solo logo (34 × 42) e iconos.
 - Contenido: relleno 32 px arriba y lados, 48 px abajo; ancho máximo 1000 px, centrado.
 - Encabezado: título y subtítulo a la izquierda; acción principal arriba a la derecha.
 - Tarjeta: blanca, borde 1 px `#C0C0C0`, esquinas 16 px, relleno 16 × 24.
@@ -110,12 +115,22 @@ Alto 36 px (32 px los pequeños, texto 12), peso 600, esquinas 8 px, borde 1 px,
 - Al presionar se hunde (escala .94, 60 ms).
 - En espera: cambia el texto ("Entrando…") y se desactiva.
 - Solo icono: siempre `aria-label` y `title`.
-- El naranja nunca se usa en una acción secundaria.
+- El naranja nunca se usa en reposo en una acción secundaria.
+
+Otros botones, cada uno con su función fija:
+
+| Tipo | Clase | Regla |
+|---|---|---|
+| De pago | `.paybtn` | 32 px, blanco con borde, texto azul 12 px con icono. Encima: azul con texto blanco. Deshacer: texto gris |
+| Tarjeta-botón | `.nextpay` | Tarjeta completa (16 px) que lleva a otra pantalla |
+| Saltar al contenido | `.skip` | Azul, texto blanco; visible solo con foco |
+
+Si un botón nuevo no encaja en ningún tipo, se propone como OPCIÓN.
 
 ## 8.2 Campos
 - Alto 36 px, fondo blanco, borde `#566070`, esquinas 8 px, cursor `#FF5E00`. Encima: borde azul.
 - Etiqueta arriba, 12 px gris. Placeholder gris.
-- Casilla: 16 a 18 px, marcada en color de la paleta, con su texto a la derecha. "Mostrar contraseña" queda 16 px bajo el campo.
+- Casilla: 16 px marcada en naranja; en el acceso, 18 px marcada en azul. Siempre con su texto a la derecha. "Mostrar contraseña" queda 16 px bajo el campo.
 - Error: borde 2 px naranja y mensaje con icono de triángulo.
 
 ## 8.3 Listas desplegables y calendario
@@ -137,10 +152,12 @@ Alto 36 px (32 px los pequeños, texto 12), peso 600, esquinas 8 px, borde 1 px,
 - Título 20 px azul. Esc cierra; con datos sin guardar, pide confirmar.
 - Acciones a la derecha: primero la secundaria, al final la principal. Solo en la caja táctil van apiladas a todo el ancho.
 - Eliminar y deshacer siempre piden confirmación.
+- El kit trae 440 px; 640 y 840 los pone el proyecto.
 - En Finanzas, la tecla N abre el formulario nuevo de la pantalla.
 
 ## 8.7 Avisos y ayuda
-- Aviso breve: abajo al centro, fondo azul, texto blanco, esquinas 12 px, palomita en círculo verde. Error: fondo naranja, texto negro, con icono.
+- Aviso breve: abajo al centro, fondo azul, texto blanco, esquinas 12 px, palomita en círculo verde.
+- El aviso breve confirma acciones. Los errores se muestran junto a lo que falló (§4).
 - Tooltip: fondo azul, texto blanco, esquinas 8 px, 12 px.
 
 ## 8.8 Estados vacíos
@@ -148,6 +165,10 @@ Alto 36 px (32 px los pequeños, texto 12), peso 600, esquinas 8 px, borde 1 px,
 
 ## 8.9 Iconos
 - Línea de un mismo estilo, trazo 1.6 a 1.8 px, extremos redondeados. 18 px en menú, 15 px en acciones. Sin emojis.
+
+## 8.10 Listas de registros
+- Fila de 8 × 16: bloque de fecha azul (8 px; día 24 / 800, mes 12), nombre y descripción a la izquierda, importe a la derecha y su acción.
+- Cuando hay rejilla y lista, se cambia con control segmentado ("Cuadrícula / Lista").
 
 # 9. Movimiento y accesibilidad
 - Transiciones de 0.15 s, `cubic-bezier(.16,1,.3,1)`. Ventanas: entran en 0.22 s subiendo 8 px.
@@ -170,6 +191,8 @@ Alto 36 px (32 px los pequeños, texto 12), peso 600, esquinas 8 px, borde 1 px,
 | Sistema POS | `public/brand` | Copia (sin submódulo, por Hostinger) | `npm run kit` |
 
 - Orden en el `<head>`: fuente, `brand.css`, `components.css`, estilos del proyecto.
+- El kit contiene: `BRANDING.md`, `css/`, `fonts/`, `logo-hormiga.svg`, `favicon-32.png`, `tools/` y `plantillas/`.
+- `npm run kit` y el submódulo traen lo publicado en GitHub: publica el kit antes de actualizar un proyecto.
 - Usa variables y componentes del kit. No escribas HEX a mano ni reescribas un componente que existe.
 - El estilo de un proyecto solo agrega lo que el kit no tiene.
 - Un proyecto con clases propias que chocan con el kit devuelve el valor en un solo bloque al inicio de su hoja (POS: `ui.css`). Es temporal: lo correcto es migrar a las clases del kit.
@@ -238,10 +261,13 @@ Todo lo demás debe verse igual. Si dos proyectos muestran el mismo componente, 
 - Modo celular en Finanzas; modo oscuro en cualquiera.
 
 # 21. Historial
+- 27-12-2026: auditoría contra el kit; se agregan fuentes y favicon, índice, 8.10, botones de pago, tarjeta-botón y saltar; pendientes P10 y P11.
 - 27-12-2026: se aprueban las 9 decisiones de la sección 22.
 - 27-12-2026: se añaden 8.1 a 8.9 y 14 a 22, documentadas desde el código de ambas apps. POS ya carga `components.css` (rama local `ajuste-marca-pos`, sin publicar).
 
-# 22. Decisiones aprobadas (27-12-2026) y código por ajustar
+# 22. Decisiones y pendientes
+
+## Aprobadas (27-12-2026)
 | # | Regla | Estado del código (ramas locales, sin publicar) |
 |---|---|---|
 | P1 | Un eslogan por sistema, solo en el acceso (§1) | Cumple |
@@ -253,3 +279,9 @@ Todo lo demás debe verse igual. Si dos proyectos muestran el mismo componente, 
 | P7 | POS: barra de 232 px bajo 1264 px (§13) | Cumple |
 | P8 | POS: inicio del panel es pantalla propia (§13) | Cumple |
 | P9 | Barra lateral crema (§7) | Las instrucciones globales de Claude dicen `#13273F` |
+
+## Pendientes (sin regla nueva hasta aprobar)
+| # | Diferencia | Recomendación |
+|---|---|---|
+| P10 | §8.4 dice que las pestañas bajan a dos líneas; `components.css` las deja en una con desplazamiento (POS ya lo corrige) | Ajustar el kit al manual |
+| P11 | Casillas del panel POS en azul; el kit las pinta naranja | Naranja, como el kit |

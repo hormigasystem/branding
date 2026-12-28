@@ -8,6 +8,8 @@ Kit de marca único para todos los proyectos.
 | `css/brand.css` | Colores, tipografía, medidas y base de estilos (variables). |
 | `css/components.css` | Barra lateral, tarjetas, botones, campos, pestañas, ventanas, avisos y calendario. |
 | `logo-hormiga.svg` | Isotipo de la hormiga. |
+| `favicon-32.png` | Respaldo PNG del favicon. |
+| `fonts/` | Plus Jakarta Sans (woff2 latin y latin-ext). |
 | `tools/check-brand.js` | Revisión automática: colores, tipografía, degradados y sombras. |
 | `plantillas/CLAUDE.md` | Copiar a cada proyecto para que Claude lea el manual. |
 | `plantillas/revision-de-marca.yml` | Copiar a `.github/workflows/` de cada proyecto. |

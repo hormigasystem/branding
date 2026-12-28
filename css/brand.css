@@ -2,10 +2,8 @@
    Tokens y base de la marca. Única fuente de colores, tipografía y medidas.
    Los proyectos usan estas variables; nunca escriben un HEX a mano. */
 
-/* Tipografía: cargar en el <head> de cada proyecto:
-   <link rel="preconnect" href="https://fonts.googleapis.com">
-   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet"> */
+/* Tipografía: se aloja en el propio sitio con los archivos de fonts/ del kit
+   (@font-face, pesos 500 a 800, font-display:swap y preload del latin). Sin peticiones a Google. */
 
 :root{
   color-scheme:light;
