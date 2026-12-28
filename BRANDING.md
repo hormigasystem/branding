@@ -242,14 +242,14 @@ Todo lo demás debe verse igual. Si dos proyectos muestran el mismo componente, 
 - 27-12-2026: se añaden 8.1 a 8.9 y 14 a 22, documentadas desde el código de ambas apps. POS ya carga `components.css` (rama local `ajuste-marca-pos`, sin publicar).
 
 # 22. Decisiones aprobadas (27-12-2026) y código por ajustar
-| # | Regla | Falta en el código |
+| # | Regla | Estado del código (ramas locales, sin publicar) |
 |---|---|---|
-| P1 | Un eslogan por sistema, solo en el acceso (§1) | Nada |
-| P2 | Foco de botones naranja (§4) | `brand.css` los pinta azul |
-| P3 | Menú de 32 px (§7) | `components.css` dice 36 px |
-| P4 | Ventanas de 440, 640 u 840 px (§8.6) | Gasto y corte de POS miden 560 px |
-| P5 | Botones de ventana a la derecha (§8.6) | Ventanas del panel POS los apilan |
-| P6 | Estado vacío punteado con botón (§8.8) | Panel POS usa tarjeta blanca |
-| P7 | POS: barra de 232 px bajo 1264 px (§13) | Nada |
-| P8 | POS: inicio del panel es pantalla propia (§13) | Nada |
+| P1 | Un eslogan por sistema, solo en el acceso (§1) | Cumple |
+| P2 | Foco de botones naranja (§4) | Kit y POS cumplen; Finanzas al actualizar el kit |
+| P3 | Menú de 32 px (§7) | Cumple |
+| P4 | Ventanas de 440, 640 u 840 px (§8.6) | POS cumple |
+| P5 | Botones de ventana a la derecha (§8.6) | POS cumple |
+| P6 | Estado vacío punteado con botón (§8.8) | POS cumple |
+| P7 | POS: barra de 232 px bajo 1264 px (§13) | Cumple |
+| P8 | POS: inicio del panel es pantalla propia (§13) | Cumple |
 | P9 | Barra lateral crema (§7) | Las instrucciones globales de Claude dicen `#13273F` |
