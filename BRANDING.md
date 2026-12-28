@@ -102,6 +102,7 @@ Proporción guía: 60% crema y blanco, 30% azul marino, 10% naranja.
 - Usa siempre las variables (`var(--brand)`, `var(--accent)`, etc.) y los componentes del kit. No escribas un HEX a mano ni reescribas un componente que ya existe.
 - Un estilo propio del proyecto solo agrega lo que el kit no tiene, y usa las mismas variables.
 - Antes de entregar, corre `node brand/tools/check-brand.js app` (o la carpeta del proyecto) y corrige todo lo que reporte.
+- Paridad entre proyectos: pega `tools/paridad-dump.js` en la consola de una pantalla de cada proyecto, guarda cada resultado en un .json y compáralos con `node brand/tools/paridad.js a.json b.json`. Toda diferencia se corrige o se justifica en la sección 13.
 
 # 12. Antes de entregar cualquier diseño o código
 Verifica que solo usaste los 9 colores HEX de la paleta (más el velo autorizado) y únicamente Plus Jakarta Sans, con el logo intacto, los estados con ícono y texto, y el texto legible. La revisión automática del kit debe terminar sin problemas.
