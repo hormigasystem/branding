@@ -249,7 +249,7 @@ Todo lo demás debe verse igual. Si dos proyectos muestran el mismo componente, 
 - Dos columnas 5 / 7. Izquierda: panel `#13273F`, marco de 1 px `#566070` a 24 px del borde, logo al centro y "Hormiga System®" abajo (14 px, blanco).
 - Derecha: fondo crema, formulario centrado de 360 px (448 px desde 1600 × 800).
 - Título 32 / 800 (48 en pantallas grandes); subtítulo 16 px gris.
-- Cuadros de acceso (usuario, correo, contraseña, código y PIN), idénticos en todos los sistemas: ancho del formulario (360 / 448), alto 54 px (60 en grande, 46 con menos de 660 px de alto), fondo blanco, borde 1 px `#566070`, esquinas 8, relleno lateral 16, texto 16 / 500. Excepción: el cuadro del PIN mide 64 px en todas las pantallas y sus puntos, 32 px.
+- Cuadros de acceso (usuario, correo, contraseña y código), idénticos en todos los sistemas: ancho del formulario (360 / 448), alto 54 px (60 en grande, 46 con menos de 660 px de alto), fondo blanco, borde 1 px `#566070`, esquinas 8, relleno lateral 16, texto 16 / 500. El cuadro del PIN no es de formulario y no sigue esta regla: mide 68 px de alto, con puntos de 32 px.
 - El botón principal sigue las reglas de §8.1, "Botones de acceso".
 - El error va bajo el formulario con borde naranja e icono, sin mover lo demás.
 
@@ -292,6 +292,7 @@ Todo lo demás debe verse igual. Si dos proyectos muestran el mismo componente, 
 - Modo celular en Finanzas; modo oscuro en cualquiera.
 
 # 21. Historial
+- 28-12-2026: el PIN sale de la regla de cuadros de formulario (§14).
 - 28-12-2026: el cuadro del PIN vuelve a 64 px como excepción (§14).
 - 28-12-2026: cuadros de acceso con medida única en los dos sistemas (§14).
 - 28-12-2026: se agrega la lista de botones de acceso (§8.1).
