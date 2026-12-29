@@ -219,12 +219,14 @@ Todo lo demás debe verse igual. Si dos proyectos muestran el mismo componente, 
 - Dos columnas 5 / 7. Izquierda: panel `#13273F`, marco de 1 px `#566070` a 24 px del borde, logo al centro y "Hormiga System®" abajo (14 px, blanco).
 - Derecha: fondo crema, formulario centrado de 360 px (448 px desde 1600 × 800).
 - Título 32 / 800 (48 en pantallas grandes); subtítulo 16 px gris.
-- Campos de 54 px (60 grande, 46 con poca altura). Botón principal de ancho completo, 56 px (62 / 48).
+- Campos de 54 px (60 grande, 46 con poca altura).
+- Botón principal de acceso, idéntico en todos los sistemas (incluidos PIN, vinculación e instalación): ancho del formulario (360 / 448), alto 56 px (62 en grande, 48 con menos de 660 px de alto), 14 / 600 (16 en grande), esquinas 8, naranja con texto negro; al pasar el cursor, azul con texto blanco.
+- En la pantalla de PIN el botón va debajo del teclado, no como tecla.
 - El error va bajo el formulario con borde naranja e icono, sin mover lo demás.
 
 # 15. Caja táctil (POS)
 - Teclado numérico de 3 columnas: teclas de 48 a 72 px de alto, números de 24 px, separación 8 a 10 px.
-- Botón de cobro o confirmación: mínimo 56 px, 16 / 700.
+- Botón de cobro o confirmación (dentro de la caja, no en el acceso): mínimo 56 px, 16 / 700.
 - Campo de monto: cifra de 48 / 800 alineada a la derecha; foco azul.
 - Cambio y total cobrado: 48 / 800.
 - Atajos visibles en `kbd`: F1 ayuda, F2 buscar, F9 cobrar, Esc cerrar o vaciar, Enter confirmar.
