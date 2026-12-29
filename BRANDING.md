@@ -116,6 +116,7 @@ Alto 36 px (32 px los pequeños, texto 12), peso 600, esquinas 8 px, borde 1 px,
 - En espera: cambia el texto ("Entrando…") y se desactiva.
 - Solo icono: siempre `aria-label` y `title`.
 - El naranja nunca se usa en reposo en una acción secundaria.
+- Al pasar el cursor, todo botón activo muestra un contorno naranja de 2 px separado 2 px. Los enlaces (`.lnk`, `.lk`) y los desactivados no.
 - Excepción de medida: el botón principal de las pantallas de acceso mide 56 px (§14).
 
 Otros botones, cada uno con su función fija:
@@ -223,6 +224,7 @@ Todo lo demás debe verse igual. Si dos proyectos muestran el mismo componente, 
 - Campos de 54 px (60 grande, 46 con poca altura).
 - Botón principal de acceso, idéntico en todos los sistemas (incluidos PIN, vinculación e instalación): ancho del formulario (360 / 448), alto 56 px (62 en grande, 48 con menos de 660 px de alto), 14 / 600 (16 en grande), esquinas 8, naranja con texto negro; al pasar el cursor, azul con texto blanco.
 - En la pantalla de PIN el botón va debajo del teclado, no como tecla.
+- El botón principal de acceso lleva el contorno naranja fijo mientras esté activo; con foco de teclado se separa a 4 px.
 - El error va bajo el formulario con borde naranja e icono, sin mover lo demás.
 
 # 15. Caja táctil (POS)
@@ -264,6 +266,7 @@ Todo lo demás debe verse igual. Si dos proyectos muestran el mismo componente, 
 - Modo celular en Finanzas; modo oscuro en cualquiera.
 
 # 21. Historial
+- 28-12-2026: contorno naranja fijo en el botón de acceso y al pasar el cursor en los demás.
 - 28-12-2026: botón principal de acceso con medida única en los dos sistemas; "Entrar" del PIN pasa debajo del teclado. Publicado.
 - 27-12-2026: kit, Finanzas Personales y Sistema POS publicados.
 - 27-12-2026: auditoría contra el kit; se agregan fuentes y favicon, índice, 8.10, botones de pago, tarjeta-botón y saltar; se resuelven P10 (pestañas) y P11 (casillas).
@@ -292,3 +295,4 @@ Todo lo demás debe verse igual. Si dos proyectos muestran el mismo componente, 
 | P11 | Casillas naranjas; en el acceso, azules (§8.2) | POS cumple |
 | P12 | Botón principal de acceso idéntico en todas las pantallas (§14) | Cumple |
 | P13 | En el PIN, el botón va debajo del teclado (§14) | Cumple |
+| P14 | Contorno naranja: fijo en accesos, al pasar el cursor en el resto (§8.1, §14) | Cumple |
