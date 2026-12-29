@@ -101,6 +101,16 @@ Proporción guía: 60 % crema y blanco, 30 % azul marino, 10 % naranja.
 # 8. Componentes
 
 ## 8.1 Botones
+Dos secciones, cada una con su medida. No se mezclan.
+
+### Botones de acceso (56 px)
+El botón principal de las pantallas antes de entrar a un sistema.
+
+- Botón principal de acceso, idéntico en todos los sistemas (incluidos PIN, vinculación e instalación): ancho del formulario (360 / 448), alto 56 px (62 en grande, 48 con menos de 660 px de alto), 14 / 600 (16 en grande), esquinas 8, naranja con texto negro; al pasar el cursor, azul con texto blanco.
+- En la pantalla de PIN el botón va debajo del teclado, no como tecla.
+- El botón principal de acceso lleva el contorno naranja fijo mientras esté activo; con foco de teclado se separa a 4 px. Grosor 2 px.
+
+### Botones internos (36 px)
 Alto 36 px (32 px los pequeños, texto 12), peso 600, esquinas 8 px, borde 1 px, texto con verbo en mayúscula inicial ("Guardar"). Separación mínima 8 px.
 
 | Tipo | Clase del kit | Reposo | Cursor encima |
@@ -116,8 +126,7 @@ Alto 36 px (32 px los pequeños, texto 12), peso 600, esquinas 8 px, borde 1 px,
 - En espera: cambia el texto ("Entrando…") y se desactiva.
 - Solo icono: siempre `aria-label` y `title`.
 - El naranja nunca se usa en reposo en una acción secundaria.
-- Al pasar el cursor, todo botón activo muestra un contorno naranja de 2 px separado 2 px. Los enlaces (`.lnk`, `.lk`) y los desactivados no.
-- Excepción de medida: el botón principal de las pantallas de acceso mide 56 px (§14).
+- Al pasar el cursor, todo botón activo muestra un contorno naranja fino, de 1 px separado 2 px. Los enlaces (`.lnk`, `.lk`) y los desactivados no.
 
 Otros botones, cada uno con su función fija:
 
@@ -222,9 +231,7 @@ Todo lo demás debe verse igual. Si dos proyectos muestran el mismo componente, 
 - Derecha: fondo crema, formulario centrado de 360 px (448 px desde 1600 × 800).
 - Título 32 / 800 (48 en pantallas grandes); subtítulo 16 px gris.
 - Campos de 54 px (60 grande, 46 con poca altura).
-- Botón principal de acceso, idéntico en todos los sistemas (incluidos PIN, vinculación e instalación): ancho del formulario (360 / 448), alto 56 px (62 en grande, 48 con menos de 660 px de alto), 14 / 600 (16 en grande), esquinas 8, naranja con texto negro; al pasar el cursor, azul con texto blanco.
-- En la pantalla de PIN el botón va debajo del teclado, no como tecla.
-- El botón principal de acceso lleva el contorno naranja fijo mientras esté activo; con foco de teclado se separa a 4 px.
+- El botón principal sigue las reglas de §8.1, "Botones de acceso".
 - El error va bajo el formulario con borde naranja e icono, sin mover lo demás.
 
 # 15. Caja táctil (POS)
@@ -266,6 +273,7 @@ Todo lo demás debe verse igual. Si dos proyectos muestran el mismo componente, 
 - Modo celular en Finanzas; modo oscuro en cualquiera.
 
 # 21. Historial
+- 28-12-2026: los botones se dividen en acceso (56 px) e internos (36 px); el contorno de los internos baja a 1 px.
 - 28-12-2026: contorno naranja fijo en el botón de acceso y al pasar el cursor en los demás.
 - 28-12-2026: botón principal de acceso con medida única en los dos sistemas; "Entrar" del PIN pasa debajo del teclado. Publicado.
 - 27-12-2026: kit, Finanzas Personales y Sistema POS publicados.

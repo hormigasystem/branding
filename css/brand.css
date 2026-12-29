@@ -67,4 +67,4 @@ p,.sub{text-wrap:pretty}
 
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 /* contorno naranja al pasar el cursor (manual §8.1) */
-button:hover:not(:disabled):not(.lk):not(.lnk),a.btn:hover{outline:2px solid var(--accent);outline-offset:2px}
+button:hover:not(:disabled):not(.lk):not(.lnk),a.btn:hover{outline:1px solid var(--accent);outline-offset:2px}
