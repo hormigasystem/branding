@@ -249,7 +249,7 @@ Todo lo demás debe verse igual. Si dos proyectos muestran el mismo componente, 
 - Dos columnas 5 / 7. Izquierda: panel `#13273F`, marco de 1 px `#566070` a 24 px del borde, logo al centro y "Hormiga System®" abajo (14 px, blanco).
 - Derecha: fondo crema, formulario centrado de 360 px (448 px desde 1600 × 800).
 - Título 32 / 800 (48 en pantallas grandes); subtítulo 16 px gris.
-- Cuadros de acceso (usuario, correo, contraseña, código y PIN), idénticos en todos los sistemas: ancho del formulario (360 / 448), alto 54 px (60 en grande, 46 con menos de 660 px de alto), fondo blanco, borde 1 px `#566070`, esquinas 8, relleno lateral 16, texto 16 / 500. Excepción: el cuadro del PIN mide 64 px (48 en pantalla baja) y sus puntos, 32 px.
+- Cuadros de acceso (usuario, correo, contraseña, código y PIN), idénticos en todos los sistemas: ancho del formulario (360 / 448), alto 54 px (60 en grande, 46 con menos de 660 px de alto), fondo blanco, borde 1 px `#566070`, esquinas 8, relleno lateral 16, texto 16 / 500. Excepción: el cuadro del PIN mide 64 px en todas las pantallas y sus puntos, 32 px.
 - El botón principal sigue las reglas de §8.1, "Botones de acceso".
 - El error va bajo el formulario con borde naranja e icono, sin mover lo demás.
 
