@@ -110,6 +110,25 @@ El botón principal de las pantallas antes de entrar a un sistema.
 - En la pantalla de PIN el botón va debajo del teclado, no como tecla.
 - El botón principal de acceso lleva el contorno naranja fijo mientras esté activo; con foco de teclado se separa a 4 px. Grosor 2 px.
 
+Pantallas que lo usan:
+
+| Sistema | Pantalla | Botón |
+|---|---|---|
+| Finanzas | Inicio de sesión | Iniciar sesión |
+| Finanzas | Configuración inicial (solo al instalar) | Crear |
+| Panel POS | Entrar | Entrar |
+| Panel POS | Crea tu cuenta | Crear cuenta |
+| Panel POS | Revisa tu correo | Confirmar correo |
+| Panel POS | Recupera tu acceso | Enviar código |
+| Panel POS | Contraseña nueva | Cambiar contraseña |
+| Caja | Aún sin vincular | Vincular esta caja |
+| Caja | Paso 1 | Continuar |
+| Caja | Paso 2 | Vincular esta caja |
+| Caja | PIN | Entrar |
+| Caja | Sin internet | Reintentar |
+
+Una pantalla de acceso nueva usa este mismo botón y se agrega a la tabla.
+
 ### Botones internos (36 px)
 Alto 36 px (32 px los pequeños, texto 12), peso 600, esquinas 8 px, borde 1 px, texto con verbo en mayúscula inicial ("Guardar"). Separación mínima 8 px.
 
@@ -273,6 +292,7 @@ Todo lo demás debe verse igual. Si dos proyectos muestran el mismo componente, 
 - Modo celular en Finanzas; modo oscuro en cualquiera.
 
 # 21. Historial
+- 28-12-2026: se agrega la lista de botones de acceso (§8.1).
 - 28-12-2026: los botones se dividen en acceso (56 px) e internos (36 px); el contorno de los internos baja a 1 px.
 - 28-12-2026: contorno naranja fijo en el botón de acceso y al pasar el cursor en los demás.
 - 28-12-2026: botón principal de acceso con medida única en los dos sistemas; "Entrar" del PIN pasa debajo del teclado. Publicado.
