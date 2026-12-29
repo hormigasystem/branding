@@ -116,6 +116,7 @@ Alto 36 px (32 px los pequeños, texto 12), peso 600, esquinas 8 px, borde 1 px,
 - En espera: cambia el texto ("Entrando…") y se desactiva.
 - Solo icono: siempre `aria-label` y `title`.
 - El naranja nunca se usa en reposo en una acción secundaria.
+- Excepción de medida: el botón principal de las pantallas de acceso mide 56 px (§14).
 
 Otros botones, cada uno con su función fija:
 
@@ -263,6 +264,7 @@ Todo lo demás debe verse igual. Si dos proyectos muestran el mismo componente, 
 - Modo celular en Finanzas; modo oscuro en cualquiera.
 
 # 21. Historial
+- 28-12-2026: botón principal de acceso con medida única en los dos sistemas; "Entrar" del PIN pasa debajo del teclado. Publicado.
 - 27-12-2026: kit, Finanzas Personales y Sistema POS publicados.
 - 27-12-2026: auditoría contra el kit; se agregan fuentes y favicon, índice, 8.10, botones de pago, tarjeta-botón y saltar; se resuelven P10 (pestañas) y P11 (casillas).
 - 27-12-2026: se aprueban las 9 decisiones de la sección 22.
@@ -288,3 +290,5 @@ Todo lo demás debe verse igual. Si dos proyectos muestran el mismo componente, 
 |---|---|---|
 | P10 | Las pestañas bajan a dos líneas, nunca se cortan (§8.4) | Cumple |
 | P11 | Casillas naranjas; en el acceso, azules (§8.2) | POS cumple |
+| P12 | Botón principal de acceso idéntico en todas las pantallas (§14) | Cumple |
+| P13 | En el PIN, el botón va debajo del teclado (§14) | Cumple |
