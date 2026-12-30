@@ -221,7 +221,7 @@ Si un botón nuevo no encaja en ningún tipo, se propone como OPCIÓN.
 | Sistema POS | `public/brand` | Copia (sin submódulo, por Hostinger) | `npm run kit` |
 
 - Orden en el `<head>`: fuente, `brand.css`, `components.css`, estilos del proyecto.
-- El kit contiene: `BRANDING.md`, `css/`, `fonts/`, `logo-hormiga.svg`, `favicon-32.png`, `tools/` y `plantillas/`.
+- El kit contiene: `BRANDING.md`, `css/`, `fonts/`, `logo-hormiga.svg`, `favicon-32.png`, `logo-correo.png`, `tools/` y `plantillas/`.
 - `npm run kit` y el submódulo traen lo publicado en GitHub: publica el kit antes de actualizar un proyecto.
 - Usa variables y componentes del kit. No escribas HEX a mano ni reescribas un componente que existe.
 - El estilo de un proyecto solo agrega lo que el kit no tiene.
@@ -254,6 +254,7 @@ Todo lo demás debe verse igual. Si dos proyectos muestran el mismo componente, 
 - "Mostrar contraseña", igual en todos los sistemas: casilla de 18 px marcada en azul, texto azul 14 / 500, separación 10 px, 16 px bajo el campo (en la caja el área táctil mide 44 px).
 - Todo cuadro de contraseña de acceso avisa "Bloq Mayús activado": icono de 16 px y texto gris 12 / 500, arriba a la derecha del cuadro. Se quita al salir del cuadro.
 - El botón principal sigue las reglas de §8.1, "Botones de acceso".
+- Excepción por ahora: Configuración inicial de Finanzas (`setup.php`, solo al instalar) no lleva "Mostrar contraseña" ni logotipo.
 - El error va bajo el formulario con borde naranja e icono, sin mover lo demás.
 
 # 15. Caja táctil (POS)
@@ -295,6 +296,7 @@ Todo lo demás debe verse igual. Si dos proyectos muestran el mismo componente, 
 - Modo celular en Finanzas; modo oscuro en cualquiera.
 
 # 21. Historial
+- 29-12-2026: se anota la excepción de Configuración inicial en los accesos (§14).
 - 29-12-2026: isotipo nuevo en `#FF5E00`, sin contorno interno; Finanzas y POS toman todos sus logos del kit (§6).
 - 29-12-2026: el panel de acceso de Finanzas se iguala al del POS; la marca pasa de blanco a crema (§14).
 - 29-12-2026: aviso de Bloq Mayús en las 6 pantallas de acceso con contraseña (§14).
