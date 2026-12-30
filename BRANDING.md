@@ -246,7 +246,7 @@ La marca es idéntica en todos los proyectos: colores, tipografía, componentes 
 Todo lo demás debe verse igual. Si dos proyectos muestran el mismo componente, ambos usan el valor del kit.
 
 # 14. Pantalla de acceso
-- Dos columnas 5 / 7. Izquierda: panel `#13273F`, marco de 1 px `#566070` a 24 px del borde, logo al centro y "Hormiga System®" abajo (14 px, blanco).
+- Dos columnas 5 / 7. Izquierda: panel `#13273F`, marco de 1 px `#566070` a 24 px del borde, logo al centro y "Hormiga System®" abajo (14 px, peso 500, crema `#F8F7F1`), a 48 px del borde. Con 680 px de alto o menos, el marco pasa a 16 px y la marca a 32 px.
 - Derecha: fondo crema, formulario centrado de 360 px (448 px desde 1600 × 800).
 - Título 32 / 800 (48 en pantallas grandes); subtítulo 16 px gris.
 - Cuadros de acceso (usuario, correo, contraseña y código), idénticos en todos los sistemas: ancho del formulario (360 / 448), alto 54 px (60 en grande, 46 con menos de 660 px de alto), fondo blanco, borde 1 px `#566070`, esquinas 8, relleno lateral 16, texto 16 / 500. El cuadro del PIN no es de formulario y no sigue esta regla: mide 68 px de alto, con puntos de 32 px.
@@ -295,6 +295,7 @@ Todo lo demás debe verse igual. Si dos proyectos muestran el mismo componente, 
 - Modo celular en Finanzas; modo oscuro en cualquiera.
 
 # 21. Historial
+- 29-12-2026: el panel de acceso de Finanzas se iguala al del POS; la marca pasa de blanco a crema (§14).
 - 29-12-2026: aviso de Bloq Mayús en las 6 pantallas de acceso con contraseña (§14).
 - 28-12-2026: "Mostrar contraseña" de Finanzas toma el estilo del POS (§14).
 - 28-12-2026: el selector de sucursal toma la medida de los cuadros de acceso (§14).
