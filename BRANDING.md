@@ -145,7 +145,7 @@ Alto 36 px (32 px los pequeños, texto 12), peso 600, esquinas 8 px, borde 1 px,
 - En espera: cambia el texto ("Entrando…") y se desactiva.
 - Solo icono: siempre `aria-label` y `title`.
 - El naranja nunca se usa en reposo en una acción secundaria.
-- Al pasar el cursor, todo botón activo muestra un contorno naranja fino, de 1 px separado 2 px. Los enlaces (`.lnk`, `.lk`) y los desactivados no.
+- Al pasar el cursor no se añade contorno: cada botón solo cambia como indica la tabla.
 
 Otros botones, cada uno con su función fija:
 
@@ -299,6 +299,7 @@ Todo lo demás debe verse igual. Si dos proyectos muestran el mismo componente, 
 # 21. Historial
 - 29-12-2026: se unifica la tipografía de los accesos por categoría (§14).
 - 29-12-2026: se anota la excepción de Configuración inicial en los accesos (§14).
+- 30-12-2026: se elimina el contorno naranja al pasar el cursor; el botón de acceso conserva su contorno fijo.
 - 29-12-2026: isotipo nuevo en `#FF5E00`, sin contorno interno; Finanzas y POS toman todos sus logos del kit (§6).
 - 29-12-2026: el panel de acceso de Finanzas se iguala al del POS; la marca pasa de blanco a crema (§14).
 - 29-12-2026: aviso de Bloq Mayús en las 6 pantallas de acceso con contraseña (§14).
@@ -338,4 +339,4 @@ Todo lo demás debe verse igual. Si dos proyectos muestran el mismo componente, 
 | P11 | Casillas naranjas; en el acceso, azules (§8.2) | POS cumple |
 | P12 | Botón principal de acceso idéntico en todas las pantallas (§14) | Cumple |
 | P13 | En el PIN, el botón va debajo del teclado (§14) | Cumple |
-| P14 | Contorno naranja: fijo en accesos, al pasar el cursor en el resto (§8.1, §14) | Cumple |
+| P14 | Contorno naranja: fijo en accesos, sin contorno al pasar el cursor (§8.1, §14) | Cumple |
