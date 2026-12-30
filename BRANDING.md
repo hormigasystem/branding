@@ -74,12 +74,12 @@ Proporción guía: 60 % crema y blanco, 30 % azul marino, 10 % naranja.
 
 # 6. Logo
 - Isotipo original en `#FF5E00`, proporciones intactas (2920 × 3620).
-- Contorno interno del hexágono central: `#FFFFFF` sobre claro, `#13273F` sobre azul.
+- Un solo color, sin contorno en el hexágono central, igual sobre claro y sobre azul.
 - Barra lateral: 48 × 60 px junto al nombre. Encabezado de caja: 44 px de alto (32 px a menos de 1264 px).
 - Acceso: centrado sobre `#13273F`, alto `min(36vh, 21vw, 420px)`.
 - Margen libre de al menos la mitad de su altura. Mínimo 24 px de alto.
 - El nombre junto al logo no lleva punto ni adorno.
-- Archivos del kit: `logo-hormiga.svg` y `favicon-32.png`. Si falta alguno, pídelo antes de continuar.
+- Archivo maestro: `logo-hormiga.svg`. De él salen `favicon-32.png` y `logo-correo.png` (96 × 119, para correos). Todos los logos de los sistemas se toman del kit: no se redibujan, no se pegan dentro del código ni se guardan copias aparte. Si falta alguno, pídelo antes de continuar.
 
 # 7. Estructura y diseño visual
 - Compacto: poco espacio dentro y entre tarjetas y listas. Ritmo 8, 16, 24, 32, 48 px.
@@ -295,6 +295,7 @@ Todo lo demás debe verse igual. Si dos proyectos muestran el mismo componente, 
 - Modo celular en Finanzas; modo oscuro en cualquiera.
 
 # 21. Historial
+- 29-12-2026: isotipo nuevo en `#FF5E00`, sin contorno interno; Finanzas y POS toman todos sus logos del kit (§6).
 - 29-12-2026: el panel de acceso de Finanzas se iguala al del POS; la marca pasa de blanco a crema (§14).
 - 29-12-2026: aviso de Bloq Mayús en las 6 pantallas de acceso con contraseña (§14).
 - 28-12-2026: "Mostrar contraseña" de Finanzas toma el estilo del POS (§14).
