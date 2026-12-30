@@ -254,6 +254,7 @@ Todo lo demás debe verse igual. Si dos proyectos muestran el mismo componente, 
 - "Mostrar contraseña", igual en todos los sistemas: casilla de 18 px marcada en azul, texto azul 14 / 500, separación 10 px, 16 px bajo el campo (en la caja el área táctil mide 44 px).
 - Todo cuadro de contraseña de acceso avisa "Bloq Mayús activado": icono de 16 px y texto gris 12 / 500, arriba a la derecha del cuadro. Se quita al salir del cuadro.
 - El botón principal sigue las reglas de §8.1, "Botones de acceso".
+- Texto de los accesos, igual en las 11 pantallas visibles: título 32 / 800 azul (48 en grande), tracking −0.03em; slogan y descripción 16 / 500 gris; etiquetas y "Mostrar contraseña" 14 / 500 azul; enlaces 14 / 600 azul; textos de ayuda y notas 14 / 500 gris.
 - Excepción por ahora: Configuración inicial de Finanzas (`setup.php`, solo al instalar) no lleva "Mostrar contraseña" ni logotipo.
 - El error va bajo el formulario con borde naranja e icono, sin mover lo demás.
 
@@ -296,6 +297,7 @@ Todo lo demás debe verse igual. Si dos proyectos muestran el mismo componente, 
 - Modo celular en Finanzas; modo oscuro en cualquiera.
 
 # 21. Historial
+- 29-12-2026: se unifica la tipografía de los accesos por categoría (§14).
 - 29-12-2026: se anota la excepción de Configuración inicial en los accesos (§14).
 - 29-12-2026: isotipo nuevo en `#FF5E00`, sin contorno interno; Finanzas y POS toman todos sus logos del kit (§6).
 - 29-12-2026: el panel de acceso de Finanzas se iguala al del POS; la marca pasa de blanco a crema (§14).
